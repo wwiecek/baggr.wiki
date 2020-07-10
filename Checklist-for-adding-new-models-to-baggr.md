@@ -12,6 +12,8 @@ See the rest of this document for instructions on how to implement these element
 * Update  `convert_inputs.R` with data specifications/conversions
 * Specify trt effect names as necessary in `baggr.R` (`effects`) - optional if there is one-dimensional treatment effect
 * Check that `remove_data_for_prior_pred()` has all the names of data inputs (necessary for running prior predictive models)
+
+Post-processing:
 * Add calculations of `treatment_effect` and `group_effects` that are model-specific
 * Add a pooling metric calculation that's specific to the model
 
@@ -44,4 +46,10 @@ __Work in progress.__
 * You must also define `effect` vector (see `baggr.R`) for models which have more than 1 treatment effect parameters (Note: control-specific parameters are not counted)
 * Each model has to have a posterior predictive version
 
+## Working with the results
+
+* `treatment_effect` and `group_effects` are the two main functions for working with results. Adding model-specific rules here is limited to defining names of parameters to extract
+* Default plotting does not need any additions as it depends on treatment and group effect functions
+* Likewise for `effect_draw()`.
+ 
 
