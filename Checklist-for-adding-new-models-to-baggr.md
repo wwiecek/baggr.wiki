@@ -41,7 +41,7 @@ __Work in progress.__
 ## Running the model
 
 * For some new models it may be necessary to define `effect` within `baggr()` call. The dimensionality of this effect should follow number of mean TEs estimated by the model. THis can be dynamic, see e.g. models of quantiles where any number (greater than 2) of quantiles can be regressed.
-* You must also define `n_parameters` (see `baggr.R:266`) for models which have more than 1 treatment effect parameters (Note: control-specific parameters are not counted)
+* You must also define `effect` vector (see `baggr.R`) for models which have more than 1 treatment effect parameters (Note: control-specific parameters are not counted)
 * Each model has to have a posterior predictive version
 
 
