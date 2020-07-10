@@ -11,6 +11,7 @@ See the rest of this document for instructions on how to implement these element
 * Update `auto_prior.R` with prior specifications
 * Update  `convert_inputs.R` with data specifications/conversions
 * Specify number of parameters `n_parameters`
+* Check that `remove_data_for_prior_pred()` has all the names of data inputs (necessary for running prior predictive models)
 * Add calculations of `treatment_effect` and `group_effects` that are model-specific
 * Add a pooling metric calculation that's specific to the model
 
