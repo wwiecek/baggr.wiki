@@ -10,6 +10,7 @@ See the rest of this document for instructions on how to implement these element
 * Update `names.R` with model label and data type specifications
 * Update `auto_prior.R` with prior specifications
 * Update  `convert_inputs.R` with data specifications/conversions
+* Specify number of parameters `n_parameters`
 * Add calculations of `treatment_effect` and `group_effects` that are model-specific
 * Add a pooling metric calculation that's specific to the model
 
@@ -39,6 +40,7 @@ __Work in progress.__
 ## Running the model
 
 * For some new models it may be necessary to define `effect` within `baggr()` call. The dimensionality of this effect should follow number of mean TEs estimated by the model. THis can be dynamic, see e.g. models of quantiles where any number (greater than 2) of quantiles can be regressed.
+* You must also define `n_parameters` (see `baggr.R:266`) for models which have more than 1 treatment effect parameters (Note: control-specific parameters are not counted)
 * Each model has to have a posterior predictive version
 
 
